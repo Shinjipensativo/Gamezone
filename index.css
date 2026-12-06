@@ -1,0 +1,81 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  min-height: 100%;
+  background-color: #090914 !important;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.game-card {
+  background: #151525;
+  border: 1px solid #34345a;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.game-card:hover {
+  transform: translateY(-7px);
+  border-color: #00d9ff;
+  box-shadow: 0 0 18px #00d9ff55;
+}
+
+.capa-jogo {
+  height: 190px;
+  object-fit: cover;
+}
+
+footer {
+  background: #05050c;
+}
+
+
+/* Ajustes para telas menores */
+
+@media (max-width: 768px) {
+  main.container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  .game-card {
+    margin-bottom: 10px;
+  }
+
+  .capa-jogo {
+    height: 220px;
+  }
+
+  .modal-dialog {
+    margin: 12px;
+  }
+}
+
+/* Ajustes para celulares pequenos */
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .capa-jogo {
+    height: 190px;
+  }
+
+  .btn {
+    font-size: 14px;
+  }
+}
