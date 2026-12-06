@@ -75,3 +75,35 @@ footer {
     font-size: 14px;
   }
 }
+
+
+/* Correção das cores após a importação do Bootstrap */
+
+html, body, #root {
+  min-height: 100%;
+  background-color: #090914 !important;
+}
+
+body {
+  color: white !important;
+}
+
+.game-card {
+  background-color: #151525 !important;
+  color: white !important;
+  border: 1px solid #34345a;
+}
+
+.game-card .card-body {
+  background-color: #151525 !important;
+  color: white !important;
+}
+
+.game-card .card-text {
+  color: #dddddd !important;
+}
+
+footer {
+  background-color: #05050c !important;
+  color: white !important;
+}
