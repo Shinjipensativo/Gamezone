@@ -1,4 +1,5 @@
 import 'bootstrap/dist/css/bootstrap.min.css'
+import './index.css'
 import { useState } from 'react'
 
 import Cabecalho from './components/Cabecalho'
